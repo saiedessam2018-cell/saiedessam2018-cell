@@ -34,6 +34,7 @@
   <img alt="GenBank" src="https://img.shields.io/badge/-GenBank-228B22?style=flat-square"/>
   <img alt="NGS" src="https://img.shields.io/badge/-NGS-8A2BE2?style=flat-square"/>
 </p>
+<img src="https://komarev.com/ghpvc/?username=saiedessam&label=Profile%20views&color=0e75b6&style=flat" />
 
 <hr/>
 
